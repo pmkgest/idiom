@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <!-- 手機觸控時禁止縮放，讓畫布佔滿螢幕 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>成語接接樂（線上版）</title>
+  <style>
+    /* 讓畫布佔滿視窗，並避免觸控時頁面捲動或選取文字 */
+    html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #1e2236; touch-action: none; user-select: none; }
+    canvas { display: block; }
+  </style>
+  <!-- 載入 p5.js（線上版：從 CDN 載入，需要網路連線） -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+</head>
+<body>
+  <!-- 載入線上版遊戲主程式（ml5 與手部模型由程式啟動後自動從網路載入） -->
+  <script src="sketch-online.js"></script>
+</body>
+</html>
